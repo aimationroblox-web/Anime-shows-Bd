@@ -1,1 +1,193 @@
 
+
+window.ANIME_CATALOGUE = [
+  {
+    id: "demon-slayer",
+    title: "Demon Slayer",
+    alternativeTitle: "Kimetsu no Yaiba",
+    poster: "assets/posters/demon-slayer.jpg",
+    banner: "assets/posters/demon-slayer.jpg",
+    year: 2019,
+    status: "Ongoing",
+    genre: ["Action", "Adventure", "Fantasy"],
+    description: "Tanjiro joins the Demon Slayer Corps to protect humanity and find a cure for his sister.",
+    seasons: [{
+      name: "Season 1",
+      episodes: [
+        { number: 1, title: "Cruelty", sub: "https://www.justwatch.com/bd/search?q=Demon%20Slayer", dub: "https://www.justwatch.com/bd/search?q=Demon%20Slayer" },
+        { number: 2, title: "Trainer Sakonji Urokodaki", sub: "https://www.justwatch.com/bd/search?q=Demon%20Slayer", dub: "https://www.justwatch.com/bd/search?q=Demon%20Slayer" }
+      ]
+    }]
+  },
+  {
+    id: "jujutsu-kaisen",
+    title: "Jujutsu Kaisen",
+    alternativeTitle: "JJK",
+    poster: "assets/posters/jujutsu-kaisen.jpg",
+    banner: "assets/posters/jujutsu-kaisen.jpg",
+    year: 2020,
+    status: "Ongoing",
+    genre: ["Action", "Supernatural", "Fantasy"],
+    description: "Yuji Itadori enters the world of cursed spirits after swallowing a powerful cursed object.",
+    seasons: [
+      {
+        name: "Season 1",
+        episodes: [
+          { number: 1, title: "Ryomen Sukuna", sub: "https://www.justwatch.com/bd/search?q=Jujutsu%20Kaisen", dub: "https://www.justwatch.com/bd/search?q=Jujutsu%20Kaisen" }
+        ]
+      },
+      {
+        name: "Season 2",
+        episodes: [
+          { number: 1, title: "Hidden Inventory", sub: "https://www.justwatch.com/bd/search?q=Jujutsu%20Kaisen", dub: "https://www.justwatch.com/bd/search?q=Jujutsu%20Kaisen" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "solo-leveling",
+    title: "Solo Leveling",
+    alternativeTitle: "Ore dake Level Up na Ken",
+    poster: "assets/posters/solo-leveling.jpg",
+    banner: "assets/posters/solo-leveling.jpg",
+    year: 2024,
+    status: "Ongoing",
+    genre: ["Action", "Fantasy", "Adventure"],
+    description: "Sung Jinwoo discovers a mysterious system that allows him to level up and become stronger.",
+    seasons: [
+      {
+        name: "Season 1",
+        episodes: [
+          { number: 1, title: "I'm Used to It", sub: "https://www.justwatch.com/bd/search?q=Solo%20Leveling", dub: "https://www.justwatch.com/bd/search?q=Solo%20Leveling" }
+        ]
+      },
+      {
+        name: "Season 2",
+        episodes: [
+          { number: 1, title: "You Aren't E-Rank, Are You?", sub: "https://www.justwatch.com/bd/search?q=Solo%20Leveling", dub: "https://www.justwatch.com/bd/search?q=Solo%20Leveling" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "attack-on-titan",
+    title: "Attack on Titan",
+    alternativeTitle: "Shingeki no Kyojin",
+    poster: "assets/posters/attack-on-titan.jpg",
+    banner: "assets/posters/attack-on-titan.jpg",
+    year: 2013,
+    status: "Completed",
+    genre: ["Action", "Drama", "Fantasy"],
+    description: "Eren Yeager and his friends fight for humanity's survival against the Titans.",
+    seasons: [{
+      name: "Season 1",
+      episodes: [
+        { number: 1, title: "To You, in 2000 Years", sub: "https://www.justwatch.com/bd/search?q=Attack%20on%20Titan", dub: "https://www.justwatch.com/bd/search?q=Attack%20on%20Titan" }
+      ]
+    }]
+  },
+  {
+    id: "one-piece",
+    title: "One Piece",
+    alternativeTitle: "ONE PIECE",
+    poster: "assets/posters/one-piece.jpg",
+    banner: "assets/posters/one-piece.jpg",
+    year: 1999,
+    status: "Ongoing",
+    genre: ["Adventure", "Action", "Comedy"],
+    description: "Monkey D. Luffy and his crew search for the legendary One Piece treasure.",
+    seasons: [{
+      name: "East Blue Saga",
+      episodes: [
+        { number: 1, title: "I'm Luffy! The Man Who's Gonna Be King of the Pirates!", sub: "https://www.justwatch.com/bd/search?q=One%20Piece", dub: "https://www.justwatch.com/bd/search?q=One%20Piece" }
+      ]
+    }]
+  },
+  {
+    id: "naruto",
+    title: "Naruto",
+    alternativeTitle: "Naruto",
+    poster: "assets/posters/naruto.jpg",
+    banner: "assets/posters/naruto.jpg",
+    year: 2002,
+    status: "Completed",
+    genre: ["Action", "Adventure", "Comedy"],
+    description: "Naruto Uzumaki dreams of becoming Hokage and earning his village's respect.",
+    seasons: [{
+      name: "Season 1",
+      episodes: [
+        { number: 1, title: "Enter: Naruto Uzumaki!", sub: "https://www.justwatch.com/bd/search?q=Naruto", dub: "https://www.justwatch.com/bd/search?q=Naruto" }
+      ]
+    }]
+  },
+  {
+    id: "death-note",
+    title: "Death Note",
+    alternativeTitle: "Desu Nōto",
+    poster: "assets/posters/death-note.jpg",
+    banner: "assets/posters/death-note.jpg",
+    year: 2006,
+    status: "Completed",
+    genre: ["Mystery", "Thriller", "Supernatural"],
+    description: "Light Yagami discovers a mysterious notebook that leads to a battle of intelligence.",
+    seasons: [{
+      name: "Season 1",
+      episodes: [
+        { number: 1, title: "Rebirth", sub: "https://www.justwatch.com/bd/search?q=Death%20Note", dub: "https://www.justwatch.com/bd/search?q=Death%20Note" }
+      ]
+    }]
+  },
+  {
+    id: "spy-x-family",
+    title: "SPY x FAMILY",
+    alternativeTitle: "Spy Family",
+    poster: "assets/posters/spy-x-family.jpg",
+    banner: "assets/posters/spy-x-family.jpg",
+    year: 2022,
+    status: "Ongoing",
+    genre: ["Comedy", "Action", "Slice of Life"],
+    description: "A spy, an assassin and a telepath form an unusual family while hiding their identities.",
+    seasons: [{
+      name: "Season 1",
+      episodes: [
+        { number: 1, title: "Operation Strix", sub: "https://www.justwatch.com/bd/search?q=Spy%20x%20Family", dub: "https://www.justwatch.com/bd/search?q=Spy%20x%20Family" }
+      ]
+    }]
+  },
+  {
+    id: "blue-lock",
+    title: "Blue Lock",
+    alternativeTitle: "Blue Lock",
+    poster: "assets/posters/blue-lock.jpg",
+    banner: "assets/posters/blue-lock.jpg",
+    year: 2022,
+    status: "Ongoing",
+    genre: ["Sports", "Drama", "Action"],
+    description: "Young football players compete to become the world's greatest striker.",
+    seasons: [{
+      name: "Season 1",
+      episodes: [
+        { number: 1, title: "Dream", sub: "https://www.justwatch.com/bd/search?q=Blue%20Lock", dub: "https://www.justwatch.com/bd/search?q=Blue%20Lock" }
+      ]
+    }]
+  },
+  {
+    id: "haikyuu",
+    title: "Haikyuu!!",
+    alternativeTitle: "Haikyu",
+    poster: "assets/posters/haikyuu.jpg",
+    banner: "assets/posters/haikyuu.jpg",
+    year: 2014,
+    status: "Completed",
+    genre: ["Sports", "Comedy", "Drama"],
+    description: "Shoyo Hinata works hard to become an outstanding volleyball player.",
+    seasons: [{
+      name: "Season 1",
+      episodes: [
+        { number: 1, title: "The End and the Beginning", sub: "https://www.justwatch.com/bd/search?q=Haikyuu", dub: "https://www.justwatch.com/bd/search?q=Haikyuu" }
+      ]
+    }]
+  }
+];
+
+console.log("ANIME SHOWS.BD: " + window.ANIME_CATALOGUE.length + " anime loaded.");
